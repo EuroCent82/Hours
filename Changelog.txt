@@ -1,0 +1,9 @@
+[b]Hours 1.0.0[/b]
+Öffnungszeiten und die daran gekoppelten Mitarbeiterzeiten lassen sich steuern.
+[b]Standard[/b] lässt die Zeiten des Spiels. [b]Custom[/b] nutzt Start und Ende. [b]AlwaysOpen[/b] lässt Kunden jederzeit hinein.
+Zeiten über Mitternacht sind möglich. Tageszyklus und Schlaf bleiben unverändert.
+Braucht [b]PineLoader 1.1.0-alpha[/b].
+Opening hours and the linked staff times can be set.
+[b]Standard[/b] leaves the game hours. [b]Custom[/b] uses Start and End. [b]AlwaysOpen[/b] lets customers enter at any time.
+Hours across midnight are allowed. Day cycle and sleep stay unchanged.
+Needs [b]PineLoader 1.1.0-alpha[/b].
